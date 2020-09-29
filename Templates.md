@@ -1,5 +1,6 @@
 ## Table of Contents
 
+* [Branching Logic](#branching-logic)
 
 ## Concepts
 
