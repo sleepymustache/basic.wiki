@@ -169,3 +169,7 @@ Hook::register(new Timer());
 ```
 
 ## Built-in Actions and Filters
+
+This is not an exhaustive list of actions and filters. Module and You can define their own modules and filters using the Hook class.
+
+**LIST TBD**
