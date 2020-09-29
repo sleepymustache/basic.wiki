@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Basics](#best-practices)
+* [Basics](#the-basics)
 * [Branching Logic](#branching-logic)
 * [Looping](#looping)
 * [Includeing other Templates](#including-other-templates)
