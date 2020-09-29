@@ -63,6 +63,31 @@ Hook::register(new Example2());                     # We must register our Modul
 
 ## The Module Class
 
+The Module class is located in the app/sleepy/core folder.
+
+There are two configurable section in the Module class: hooks and environments
+
+```php
+abstract class Module
+{
+    // A list of hooks and methods. e.g. 'sleepy_preprocess'  => 'startMethod',
+    public $hooks = [];
+
+    // The module will only execute on environments that are set to true
+    public $environments = [
+        'dev'   => true,
+        'stage' => true,
+        'live'  => true
+    ];
+
+    ...
+}
+```
+
+The hooks section tells the system which methods should be run on which hook points.
+
+The environments section tells the system if the module should be run in the dev/stage/live environments.
+
 ## Examples
 
 ## Built-in Actions and Filters
