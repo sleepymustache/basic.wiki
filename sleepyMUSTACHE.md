@@ -1,4 +1,4 @@
-# sleepyMUSTACHE
+# sleepyMUSTACHE Documentation Wiki
 
 SleepyMUSTACHE is an open-source micro-framework for creating fast and secure webpages.
 
@@ -7,13 +7,13 @@ It comes preconfigured with an optimized workflow utilizing Docker and Gulp. For
 ## Table of Contents
 
 * [Installation](installation)
-* Templates
-* Modules
-* Debugging
+* [Templates](templates)
+* [Modules](modules)
+* [Debugging](debugging)
 * MVC
-  - Routing
-  - Models
-  - Views
-  - Controllers
+  - [Routing](routing)
+  - [Models](models)
+  - [Views](views)
+  - [Controllers](controllers)
   - 
 
