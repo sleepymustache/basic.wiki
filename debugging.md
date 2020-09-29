@@ -2,6 +2,17 @@
 
 The debug class is a very simple class that makes it easy to write debug messages. Debugging can be turned off and on in the settings.php file depending on the current environment. This is very useful when migrating to the production environment to ensure that all debug messages are hidden from the end-user.
 
+## Usage
+
+```php
+
+use \Sleepy\Core\Debug;
+
+Debug::out('Example Message!');
+```
+
+The Debug::out() static method can also take arrays, objects, or anything that can be passed to var_dump.
+
 ## Types of debug output
 
 There are four ways you can display your debugging information. They are:
