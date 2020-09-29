@@ -16,24 +16,24 @@ Modules are made up of methods that run at certain times during the program's ex
 Actions are defined points in the code that a module can use to hook in their method. A good example would be an Action called "sleepy_preprocess". This action runs very early in the program's lifecycle allowing you to run code before any templates have been rendered. It can be used to verify that a user has access to a page, or to start pulling content from a web service. 
 
 ```php
-namespace Module\ExampleModule;
+namespace Module\ExampleModule;                     # It's good practice to namespace your module
 
-use \Sleepy\Core\Hook;
-use \Sleepy\Core\Module;
+use \Sleepy\Core\Hook;                              # We need both of these classes 
+use \Sleepy\Core\Module;                            # to create a module
 
-class Example1 extends Module
+class Example1 extends Module                       # All modules must extend the Module class
 {
     public $hooks = [
-        'sleepy_preprocess' => 'start'
+        'sleepy_preprocess' => 'start'              # We are going to use this action -> this method
     ];
 
     public function start()
     {
-        // Check if a user is logged in
+        // Check if a user is logged in             # Run some code here... No need to return anything.
     }
 }
 
-Hook::register(new Example1());
+Hook::register(new Example1());                     # We must register our Modules to the Hook System
 ```
 
 ***
@@ -58,7 +58,7 @@ class Example2 extends Module
     }
 }
 
-Hook::register(new Example2());
+Hook::register(new Example2());                     # We must register our Modules to the Hook System
 ```
 
 ## The Module Class
