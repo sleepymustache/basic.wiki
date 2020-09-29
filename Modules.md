@@ -172,4 +172,40 @@ Hook::register(new Timer());
 
 This is not an exhaustive list of actions and filters. Module and You can define their own modules and filters using the Hook class.
 
-**LIST TBD**
+* [MODULENAME]_preprocess
+* bind_placeholder_[PLACEHOLDER NAME]
+* prerender_template
+* render_placeholder_[PLACEHOLDER NAME]
+* render_template
+* render_template_[TEMPLATE NAME]
+* sleepy_postprocess
+* sleepy_preprocess
+* sleepy_render
+* template_each
+* template_each_[NAME]
+* template_each_array
+* template_start
+
+```php
+# Module to get all current placeholders
+namespace Module\Debug;
+
+use Sleepy\Core\Hook;
+use Sleepy\Core\Module;
+use Sleepy\Core\Debug;
+
+class ActionFilters extends Module
+{
+    public $hooks = [
+        'sleepy_postprocess' => 'show'
+    ];
+
+    public function show()
+    {
+        Debug::out(\Sleepy\Core\Hook::$hooks);
+    }
+}
+
+Hook::register(new ActionFilters());
+
+```
