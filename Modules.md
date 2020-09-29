@@ -170,7 +170,7 @@ Hook::register(new Timer());
 
 ## Built-in Actions and Filters
 
-This is not an exhaustive list of actions and filters. Module and You can define their own modules and filters using the Hook class.
+This is not an exhaustive list of actions and filters. Modules and even you can define actions and filters using the Hook class.
 
 * [MODULENAME]_preprocess
 * bind_placeholder_[PLACEHOLDER NAME]
