@@ -15,5 +15,4 @@ It comes preconfigured with an optimized workflow utilizing Docker and Gulp. For
   - [Models](models)
   - [Views](views)
   - [Controllers](controllers)
-  - 
 
