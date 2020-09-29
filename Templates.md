@@ -1,6 +1,10 @@
 ## Table of Contents
 
+*https://github.com/sleepymustache/basic/wiki/Templates#concepts
 * [Branching Logic](#branching-logic)
+* [Looping](#looping)
+* [Includeing other Templates](#including-other-templates)
+* [Best Practices](#best-practices)
 
 ## Concepts
 
