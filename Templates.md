@@ -1,12 +1,12 @@
 ## Table of Contents
 
-*https://github.com/sleepymustache/basic/wiki/Templates#concepts
+* [Basics](https://github.com/sleepymustache/basic/wiki/Templates#concepts)
 * [Branching Logic](#branching-logic)
 * [Looping](#looping)
 * [Includeing other Templates](#including-other-templates)
 * [Best Practices](#best-practices)
 
-## Concepts
+## The Basics
 
 Each page in SleepyMUSTACHE consists of two main elements: Templates and Placeholders. The Template is an HTML page that can contain variables which we call placeholders. Placeholders are useful to make templates reusable. On a basic page template, we may want to have a placeholder for the heading and the body copy.
 
