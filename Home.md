@@ -8,8 +8,8 @@ It comes preconfigured with an optimized workflow utilizing Docker and Gulp. For
 
 * [Installation](installation)
 * [Templates](templates)
-* [Modules](modules)
 * [Debugging](debugging)
+* [Modules](modules)
 * MVC
   - [Routing](routing)
   - [Models](models)
