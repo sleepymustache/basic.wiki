@@ -13,15 +13,15 @@ Each page in SleepyMUSTACHE consists of two main elements: Templates and Placeho
 ***
 
 ```html
-<!-- simple.tpl -->
-<html>
-  <body>
-    <h1>{{ heading }}</h1>
-    <main>
-      {{ body }}
-    </main>
-  </body>
-</html>
+  <!-- simple.tpl -->
+  <html>
+    <body>
+      <h1>{{ heading }}</h1>
+      <main>
+        {{ body }}
+      </main>
+    </body>
+  </html>
 ```
 
 In this example file, *simple.tpl*, you can see the placeholders are surrounded by {{ and }}. 
@@ -68,6 +68,14 @@ Binding placeholders is an extremely powerful concept. Not only can you bind str
 The {{ #each }} statement allows for iterating an array of placeholders. Often times we need to display a variable amount of elements on the page, think lists. Some examples include a list of users, a list of blog entries, or a list of search results. The #each statement will iterate completely through an array and in each iteration bind the data to the template inside the #each statement. When combined with the #if statement we can accomplish branching logic such as "zebra" stripes on a table, or filtering users by role. Again, when using branching logic, explore using modules or controllers to separate business logic from presentation.
 
 ## Including Other Templates
+
+```html
+  {{ #include header }}
+    <main>
+      {{ body }}
+    </main>
+  {{ #include footer }}
+```
 
 The {{ #include }} statement is very powerful for creating reusable components. It is great for drying out your templates such as removing the header and footer and placing them in component templates. This will allow for rapid updates throughout the whole site by updating a single file. Including components is also great for separating work across your team without stepping on each other toes.
 
